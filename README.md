@@ -11,11 +11,9 @@ The site features a fully responsive design that adapts to different screen size
 
 | Device Type | Screenshot | Description |
 |-------------|------------|-------------|
-| **Desktop (PC)** | ![Desktop Layout](images/Dan-pc.png) | Full layout with all elements visible, horizontal navigation, and expanded content sections |
-| **Tablet** | ![Tablet Layout](images/Dan-ipad.png) | Medium-sized display with adjusted image sizes and reorganized content flow |
-| **Mobile (Phone)** | ![Mobile Layout](images/Dan-phone.png) | Single-column layout with optimized image sizes, stacked navigation, and touch-friendly spacing |
-
-> **Note**: Replace the image paths with your actual screenshot files.
+**Desktop (PC):** ![Desktop Layout](Images/Dan-pc.png)/ Full layout with all elements visible, horizontal navigation, and expanded content sections |
+| **Tablet** | ![Tablet Layout](Images/Dan-ipad.png) | Medium-sized display with adjusted image sizes and reorganized content flow |
+| **Mobile (Phone)** | ![Mobile Layout](Images/Dan-phone.png) | Single-column layout with optimized image sizes, stacked navigation, and touch-friendly spacing |
 
 ---
 
